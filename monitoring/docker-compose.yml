@@ -1,6 +1,6 @@
 services:
   app:
-    image: ahmedbkh/petclinic:latest
+    image: VOTRE_DOCKERHUB/petclinic:latest
     container_name: petclinic
     ports:
       - "8080:8080"
