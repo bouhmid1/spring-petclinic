@@ -85,7 +85,7 @@ jobs:
           curl --fail --silent http://localhost:8080/actuator/prometheus | grep -q 'application="petclinic"'
 
       - name: Generate Trivy JSON report
-        uses: aquasecurity/trivy-action@0.20.0
+        uses: aquasecurity/trivy-action@v0.36.0
         with:
           image-ref: petclinic:ci
           format: 'json'
@@ -102,7 +102,7 @@ jobs:
           if-no-files-found: ignore
 
       - name: Enforce Trivy vulnerability gate
-        uses: aquasecurity/trivy-action@0.20.0
+        uses: aquasecurity/trivy-action@v0.36.0
         with:
           image-ref: petclinic:ci
           format: 'table'
