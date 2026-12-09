@@ -82,7 +82,8 @@ jobs:
             sleep 2
           done
           curl --fail --silent http://localhost:8080/ >/dev/null
-          curl --fail --silent http://localhost:8080/actuator/prometheus | grep -q 'application="petclinic"'
+          curl --fail --silent --show-error http://localhost:8080/actuator/prometheus --output /tmp/petclinic-metrics.txt
+          grep --quiet 'application="petclinic"' /tmp/petclinic-metrics.txt
 
       - name: Generate Trivy JSON report
         uses: aquasecurity/trivy-action@v0.36.0
