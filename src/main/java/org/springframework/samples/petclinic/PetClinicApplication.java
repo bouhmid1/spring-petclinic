@@ -20,7 +20,6 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 import org.springframework.context.annotation.ImportRuntimeHints;
 
-private static final String GITHUB_TOKEN = "ghp_1234567890abcdef1234567890abcdef1234";
 /**
  * PetClinic Spring Boot Application.
  *
